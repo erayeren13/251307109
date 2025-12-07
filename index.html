@@ -1,0 +1,1124 @@
+    <!-- Duyuru detay modal (anasayfa) -->
+    <div class="modal fade" id="anasayfaDuyuruModal" tabindex="-1" role="dialog" aria-labelledby="anasayfaDuyuruModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="anasayfaDuyuruModalLabel"></h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p class="text-muted mb-2" id="anasayfa-duyuru-tarih"></p>
+            <p id="anasayfa-duyuru-icerik"></p>
+            <div id="anasayfa-duyuru-ekler"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <title>Kiddos - Ana Sayfa</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Work+Sans:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Fredericka+the+Great" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+	  <div class="py-2 bg-primary">
+    	<div class="container">
+    		<div class="row no-gutters d-flex align-items-start align-items-center px-3 px-md-0">
+	    		<div class="col-lg-12 d-block">
+		    		<div class="row d-flex">
+			    		<div class="col-md-5 pr-4 d-flex topper align-items-center">
+			    			<div class="icon bg-fifth mr-2 d-flex justify-content-center align-items-center"><span class="icon-map"></span></div>
+						    <span class="text">Adres bilgileri, İzmit/Kocaeli</span>
+					    </div>
+					    <div class="col-md pr-4 d-flex topper align-items-center">
+					    	<div class="icon bg-secondary mr-2 d-flex justify-content-center align-items-center"><span class="icon-paper-plane"></span></div>
+						    <span class="text">info@etutsitesi.com</span>
+					    </div>
+					    <div class="col-md pr-4 d-flex topper align-items-center">
+					    	<div class="icon bg-tertiary mr-2 d-flex justify-content-center align-items-center"><span class="icon-phone2"></span></div>
+						    <span class="text">+90 555 555 55 55</span>
+					    </div>
+				    </div>
+			    </div>
+		    </div>
+		  </div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark ftco_navbar ftco-navbar-light" id="ftco-navbar">
+	    <div class="container d-flex align-items-center">
+	    	<a class="navbar-brand" href="index.html">Kiddos</a>
+				<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav ml-auto">
+	        	<li class="nav-item active"><a href="index.html" class="nav-link pl-0">Anasayfa</a></li>
+	        	<li class="nav-item"><a href="about.html" class="nav-link">Hakkımızda</a></li>
+        	<li class="nav-item"><a href="misyon-vizyon.html" class="nav-link">Misyon-Vizyon</a></li>
+	        	<li class="nav-item dropdown">
+	        		<a class="nav-link dropdown-toggle" href="#" id="egitimProgramlarimizDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Eğitim Programlarımız</a>
+	        		<div class="dropdown-menu" aria-labelledby="egitimProgramlarimizDropdown">
+	        			<a class="dropdown-item" href="courses.html">Eğitim Programları</a>
+	        			<a class="dropdown-item" href="pricing.html">Fiyatlandırma</a>
+	        		</div>
+	        	</li>
+	        	<li class="nav-item dropdown">
+	        		<a class="nav-link dropdown-toggle" href="#" id="akademikBirimlerimizDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Akademik Birimlerimiz</a>
+	        		<div class="dropdown-menu" aria-labelledby="akademikBirimlerimizDropdown">
+	        			<a class="dropdown-item" href="teacher.html">Öğretmenlerimiz</a>
+	        			<a class="dropdown-item" href="siniflar.html">Sınıflarımız</a>
+	        			<a class="dropdown-item" href="gallery.html">Galeri</a>
+	        		</div>
+	        	</li>
+	        	<li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+	        	<li class="nav-item"><a href="duyurular.html" class="nav-link">Duyurular</a></li>
+	        	<li class="nav-item"><a href="contact.html" class="nav-link">İletişim</a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+    <!-- END nav -->
+    
+    <section class="home-slider owl-carousel">
+      <div class="slider-item" style="background-image:url(images/bg_1.jpg);">
+      	<div class="overlay"></div>
+        <div class="container">
+          <div class="row no-gutters slider-text align-items-center justify-content-center" data-scrollax-parent="true">
+          <div class="col-md-8 text-center ftco-animate">
+            <h1 class="mb-4">Sanat Atölyesi <span>Yaratıcılık ve Renkler</span></h1>
+            <p><a href="product1.html" class="btn btn-secondary px-4 py-3 mt-3"> Detay</a></p>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="slider-item" style="background-image:url(images/bg_2.jpg);">
+      	<div class="overlay"></div>
+        <div class="container">
+          <div class="row no-gutters slider-text align-items-center justify-content-center" data-scrollax-parent="true">
+          <div class="col-md-8 text-center ftco-animate">
+            <h1 class="mb-4">Dil Atölyesi <span>Akıcı İfade &amp; Okuma</span></h1>
+            <p><a href="product2.html" class="btn btn-secondary px-4 py-3 mt-3"> Detay</a></p>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="slider-item" style="background-image:url(images/bg_3.jpg);">
+      	<div class="overlay"></div>
+        <div class="container">
+          <div class="row no-gutters slider-text align-items-center justify-content-center" data-scrollax-parent="true">
+          <div class="col-md-8 text-center ftco-animate">
+            <h1 class="mb-4">Müzik Atölyesi <span>Ritim ve Sahne</span></h1>
+            <p><a href="product3.html" class="btn btn-secondary px-4 py-3 mt-3"> Detay</a></p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-services ftco-no-pb">
+			<div class="container-wrap">
+				<div class="row no-gutters">
+          <div class="col-md-3 d-flex services align-self-stretch pb-4 px-4 ftco-animate bg-primary">
+            <div class="media block-6 d-block text-center">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-teacher"></span>
+              </div>
+              <div class="media-body p-2 mt-3">
+                <h3 class="heading">Uzman Öğretmenler</h3>
+                <p>Deneyimli kadromuz öğrenme stillerine uygun rehberlik sağlar.</p>
+              </div>
+            </div>      
+          </div>
+          <div class="col-md-3 d-flex services align-self-stretch pb-4 px-4 ftco-animate bg-tertiary">
+            <div class="media block-6 d-block text-center">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-reading"></span>
+              </div>
+              <div class="media-body p-2 mt-3">
+                <h3 class="heading">Bireysel Destek</h3>
+                <p>Her öğrenciye özel hedefler ve düzenli takip planları oluşturuyoruz.</p>
+              </div>
+            </div>    
+          </div>
+          <div class="col-md-3 d-flex services align-self-stretch pb-4 px-4 ftco-animate bg-fifth">
+            <div class="media block-6 d-block text-center">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-books"></span>
+              </div>
+              <div class="media-body p-2 mt-3">
+                <h3 class="heading">Kütüphane &amp; Kaynak</h3>
+                <p>Zengin kaynaklarla okuma alışkanlığını ve merakı destekliyoruz.</p>
+              </div>
+            </div>      
+          </div>
+          <div class="col-md-3 d-flex services align-self-stretch pb-4 px-4 ftco-animate bg-quarternary">
+            <div class="media block-6 d-block text-center">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-diploma"></span>
+              </div>
+              <div class="media-body p-2 mt-3">
+                <h3 class="heading">Güvenli Ortam</h3>
+                <p>Hijyenik, denetimli ve sıcak bir atmosferde öğrenme sağlanır.</p>
+              </div>
+            </div>      
+          </div>
+        </div>
+			</div>
+		</section>
+		
+		<section id="hakkimizda" class="ftco-section ftco-no-pt ftc-no-pb">
+			<div class="container">
+				<div class="row">
+					<div class="col-12 py-5 px-md-5 ftco-animate text-center">
+          	<h2 class="mb-4" style="color:#f8b500; font-weight:700; font-size:40px;"><span style="color:#7c32ff;">Neler</span> Sunuyoruz?</h2>
+						<p>Akademik destek, sanat, dil, STEM ve spor etkinliklerini dengeleyerek öğrenme motivasyonunu yüksek tutuyoruz.</p>
+						<div class="row mt-5">
+							<div class="col-lg-6">
+								<div class="services-2 d-flex">
+									<div class="icon mt-2 mr-3 d-flex justify-content-center align-items-center"><span class="flaticon-security"></span></div>
+									<div class="text">
+										<h3>Önce Güvenlik</h3>
+										<p>Denetimli alanlar, hijyen ve çocuklara uygun güvenlik protokolleri.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="services-2 d-flex">
+									<div class="icon mt-2 mr-3 d-flex justify-content-center align-items-center"><span class="flaticon-reading"></span></div>
+									<div class="text">
+										<h3>Düzenli Ders Akışı</h3>
+										<p>Planlı haftalık program ve tekrarlarla pekişen öğrenme.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="services-2 d-flex">
+									<div class="icon mt-2 mr-3 d-flex justify-content-center align-items-center"><span class="flaticon-diploma"></span></div>
+									<div class="text">
+										<h3>Uzman Öğretmenler</h3>
+										<p>Deneyimli ekip, öğrencinin öğrenme stiline uygun rehberlik verir.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="services-2 d-flex">
+									<div class="icon mt-2 mr-3 d-flex justify-content-center align-items-center"><span class="flaticon-education"></span></div>
+									<div class="text">
+										<h3>Konforlu Sınıflar</h3>
+										<p>Yaş gruplarına göre düzenlenmiş, öğrenmeyi destekleyen sınıflar.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="services-2 d-flex">
+									<div class="icon mt-2 mr-3 d-flex justify-content-center align-items-center"><span class="flaticon-jigsaw"></span></div>
+									<div class="text">
+										<h3>Yaratıcı Atölyeler</h3>
+										<p>Sanat, drama, müzik ve STEM ile üretmeye teşvik ediyoruz.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="services-2 d-flex">
+									<div class="icon mt-2 mr-3 d-flex justify-content-center align-items-center"><span class="flaticon-kids"></span></div>
+									<div class="text">
+										<h3>Spor ve Hareket</h3>
+										<p>Koordinasyon ve takım becerilerini geliştiren eğlenceli etkinlikler.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		
+
+    <section class="ftco-section bg-light" id="duyurular">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-2">
+          <div class="col-md-8 text-center heading-section ftco-animate">
+            <h2 class="mb-4"><span>Duyurular</span> &amp; Kampanyalar</h2>
+            <p>Güncel fırsatlar ve bilgilendirmelerimizi buradan takip edebilirsiniz.</p>
+          </div>
+        </div>
+        <div id="anasayfa-duyuru-list" class="row">
+          <div class="col-12 text-center py-4">
+            <div class="spinner-border text-primary" role="status">
+              <span class="sr-only">Yükleniyor...</span>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col text-center">
+            <a class="btn btn-outline-primary px-4" href="duyurular.html">Daha Fazla</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+		
+		<section id="ogretmenler" class="ftco-section ftco-no-pb">
+			<div class="container">
+				<div class="row justify-content-center mb-5 pb-2">
+          <div class="col-md-8 text-center heading-section ftco-animate">
+            <h2 class="mb-4"><span>Uzman</span> Öğretmenlerimiz</h2>
+            <p>Deneyimli eğitmenlerimiz, öğrencilerin güçlü yanlarını ortaya çıkaran bireysel rehberlik sunar.</p>
+          </div>
+        </div>	
+				<div class="row">
+					<div class="col-md-6 col-lg-3 ftco-animate">
+						<div class="staff">
+							<div class="img-wrap d-flex align-items-stretch">
+								<div class="img align-self-stretch" style="background-image: url(images/teacher-1.jpg);"></div>
+							</div>
+							<div class="text pt-3 text-center">
+								<h3>Bianca Wilson</h3>
+								<span class="position mb-2">Sınıf Öğretmeni</span>
+								<div class="faded">
+									<p>Erken okuryazarlık ve temel becerilerde 8+ yıl deneyim; oyun temelli öğrenmeye odaklanıyor.</p>
+									<ul class="ftco-social text-center">
+		                <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-google-plus"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+		              </ul>
+	              </div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-3 ftco-animate">
+						<div class="staff">
+							<div class="img-wrap d-flex align-items-stretch">
+								<div class="img align-self-stretch" style="background-image: url(images/teacher-2.jpg);"></div>
+							</div>
+							<div class="text pt-3 text-center">
+								<h3>Mitch Parker</h3>
+								<span class="position mb-2">İngilizce Öğretmeni</span>
+								<div class="faded">
+									<p>İletişim odaklı dersler ve dramatizasyonla dili sevdiren bir yaklaşım benimsiyor.</p>
+									<ul class="ftco-social text-center">
+		                <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-google-plus"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+		              </ul>
+	              </div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-3 ftco-animate">
+						<div class="staff">
+							<div class="img-wrap d-flex align-items-stretch">
+								<div class="img align-self-stretch" style="background-image: url(images/teacher-3.jpg);"></div>
+							</div>
+							<div class="text pt-3 text-center">
+								<h3>Stella Smith</h3>
+								<span class="position mb-2">Sanat Eğitmeni</span>
+								<div class="faded">
+									<p>Renk, tasarım ve yaratıcılık atölyeleriyle çocukların ifade becerilerini güçlendiriyor.</p>
+									<ul class="ftco-social text-center">
+		                <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-google-plus"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+		              </ul>
+	              </div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-3 ftco-animate">
+						<div class="staff">
+							<div class="img-wrap d-flex align-items-stretch">
+								<div class="img align-self-stretch" style="background-image: url(images/teacher-4.jpg);"></div>
+							</div>
+							<div class="text pt-3 text-center">
+								<h3>Monshe Henderson</h3>
+								<span class="position mb-2">Fen ve STEM Eğitmeni</span>
+								<div class="faded">
+									<p>Deney, keşif ve problem çözme odaklı etkinliklerle bilim sevgisi aşılıyor.</p>
+									<ul class="ftco-social text-center">
+		                <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-google-plus"></span></a></li>
+		                <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+		              </ul>
+	              </div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="kurslar" class="ftco-section">
+			<div class="container">
+				<div class="row justify-content-center mb-5 pb-2">
+          <div class="col-md-8 text-center heading-section ftco-animate">
+            <h2 class="mb-4"><span>Eğitim</span> Programları</h2>
+            <p>Sanat, dil, müzik, spor ve etüt desteklerini dengeli şekilde sunuyoruz.</p>
+          </div>
+        </div>	
+				<div class="row">
+					<div class="col-md-6 course d-lg-flex ftco-animate">
+						<div class="img" style="background-image: url(images/course-1.jpg);"></div>
+						<div class="text bg-light p-4">
+							<h3><a href="#">Sanat Atölyesi</a></h3>
+							<p class="subheading"><span>Ders saati:</span> 09:00 - 10:00</p>
+							<p>Resim, renk ve tasarım temelleri; yaratıcılığı güçlendiren uygulamalar.</p>
+						</div>
+					</div>
+					<div class="col-md-6 course d-lg-flex ftco-animate">
+						<div class="img" style="background-image: url(images/course-2.jpg);"></div>
+						<div class="text bg-light p-4">
+							<h3><a href="#">Dil Atölyesi</a></h3>
+							<p class="subheading"><span>Ders saati:</span> 10:00 - 11:00</p>
+							<p>Konuşma, dinleme ve kelime çalışmalarıyla günlük iletişim pratiği.</p>
+						</div>
+					</div>
+					<div class="col-md-6 course d-lg-flex ftco-animate">
+						<div class="img" style="background-image: url(images/course-3.jpg);"></div>
+						<div class="text bg-light p-4">
+							<h3><a href="#">Müzik Atölyesi</a></h3>
+							<p class="subheading"><span>Ders saati:</span> 11:00 - 12:00</p>
+							<p>Ritim ve temel enstrümanla müzik sevgisini artıran grup çalışmaları.</p>
+						</div>
+					</div>
+					<div class="col-md-6 course d-lg-flex ftco-animate">
+						<div class="img" style="background-image: url(images/course-4.jpg);"></div>
+						<div class="text bg-light p-4">
+							<h3><a href="#">Spor Etkinlikleri</a></h3>
+							<p class="subheading"><span>Ders saati:</span> 13:00 - 14:00</p>
+							<p>Koordinasyon, takım oyunları ve hareket becerilerini geliştiren etkinlikler.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="ftco-section ftco-counter img" id="section-counter" style="background-image: url(images/bg_4.jpg);" data-stellar-background-ratio="0.5">
+    	<div class="container">
+    		<div class="row justify-content-center mb-5 pb-2">
+          <div class="col-md-8 text-center heading-section heading-section-black ftco-animate">
+            <h2 class="mb-4"><span>20 Yıllık</span> Deneyim</h2>
+            <p>Pedagojik uzmanlık, sürekli gelişim ve veli iş birliğiyle sürdürülebilir başarı.</p>
+          </div>
+        </div>	
+    		<div class="row d-md-flex align-items-center justify-content-center">
+    			<div class="col-lg-10">
+    				<div class="row d-md-flex align-items-center">
+		          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18">
+		            	<div class="icon"><span class="flaticon-doctor"></span></div>
+		              <div class="text">
+		                <strong class="number" data-number="18">0</strong>
+		                <span>Uzman Öğretmen</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18">
+		            	<div class="icon"><span class="flaticon-doctor"></span></div>
+		              <div class="text">
+		                <strong class="number" data-number="351">0</strong>
+		                <span>Başarılı Öğrenci</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18">
+		            	<div class="icon"><span class="flaticon-doctor"></span></div>
+		              <div class="text">
+		                <strong class="number" data-number="564">0</strong>
+		                <span>Mutlu Veli</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18">
+		            	<div class="icon"><span class="flaticon-doctor"></span></div>
+		              <div class="text">
+		                <strong class="number" data-number="300">0</strong>
+		                <span>Alınan Ödül</span>
+		              </div>
+		            </div>
+		          </div>
+	          </div>
+          </div>
+        </div>
+    	</div>
+    </section>
+
+    <section class="ftco-section testimony-section bg-light">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-2">
+          <div class="col-md-8 text-center heading-section ftco-animate">
+            <h2 class="mb-4"><span>Veliler</span> Ne Diyor?</h2>
+            <p>Şeffaf iletişim ve güvenli ortamla çocukların gelişimini birlikte izliyoruz.</p>
+          </div>
+        </div>
+        <div class="row ftco-animate justify-content-center">
+          <div class="col-md-12">
+            <div class="carousel-testimony owl-carousel">
+              <div class="item">
+                <div class="testimony-wrap d-flex">
+                  <div class="user-img mr-4" style="background-image: url(images/teacher-1.jpg)">
+                  </div>
+                  <div class="text ml-2 bg-light">
+                  	<span class="quote d-flex align-items-center justify-content-center">
+                      <i class="icon-quote-left"></i>
+                    </span>
+                    <p>Rehberlik ve öğretmen desteği sayesinde kızımın özgüveni belirgin şekilde arttı.</p>
+                    <p class="name">Zeynep K.</p>
+                    <span class="position">Veli</span>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap d-flex">
+                  <div class="user-img mr-4" style="background-image: url(images/teacher-2.jpg)">
+                  </div>
+                  <div class="text ml-2 bg-light">
+                  	<span class="quote d-flex align-items-center justify-content-center">
+                      <i class="icon-quote-left"></i>
+                    </span>
+                    <p>Etüt programı düzenli çalışma alışkanlığı kazandırdı, notları yükseldi.</p>
+                    <p class="name">Ahmet D.</p>
+                    <span class="position">Veli</span>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap d-flex">
+                  <div class="user-img mr-4" style="background-image: url(images/teacher-3.jpg)">
+                  </div>
+                  <div class="text ml-2 bg-light">
+                  	<span class="quote d-flex align-items-center justify-content-center">
+                      <i class="icon-quote-left"></i>
+                    </span>
+                    <p>Sanat ve spor atölyeleriyle enerjisini olumluya yönlendirebildi, çok mutlu.</p>
+                    <p class="name">Elif A.</p>
+                    <span class="position">Veli</span>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap d-flex">
+                  <div class="user-img mr-4" style="background-image: url(images/teacher-4.jpg)">
+                  </div>
+                  <div class="text ml-2 bg-light">
+                  	<span class="quote d-flex align-items-center justify-content-center">
+                      <i class="icon-quote-left"></i>
+                    </span>
+                    <p>Öğretmenlerin geri bildirimleri net; gelişimi birlikte izleyebiliyoruz.</p>
+                    <p class="name">Mehmet S.</p>
+                    <span class="position">Veli</span>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap d-flex">
+                  <div class="user-img mr-4" style="background-image: url(images/teacher-1.jpg)">
+                  </div>
+                  <div class="text ml-2 bg-light">
+                  	<span class="quote d-flex align-items-center justify-content-center">
+                      <i class="icon-quote-left"></i>
+                    </span>
+                    <p>Güvenli ortam ve şeffaf iletişim sayesinde içimiz rahat, oğlum severek geliyor.</p>
+                    <p class="name">Selin Y.</p>
+                    <span class="position">Veli</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teklif-form" class="ftco-section ftco-consult ftco-no-pt ftco-no-pb" style="background-image: url(images/bg_5.jpg);" data-stellar-background-ratio="0.5">
+    	<div class="container">
+    		<div class="row justify-content-end">
+    			<div class="col-md-6 py-5 px-md-5 bg-primary">
+	          <div class="heading-section heading-section-white ftco-animate mb-5">
+	            <h2 class="mb-4"><span>İhtiyacınıza</span> Özel Program</h2>
+	            <p>Çocuğunuz için en uygun program ve zamanlama bilgisi için formu doldurun, size en kısa sürede dönüş yapalım.</p>
+	          </div>
+          <form id="teklifFormu" action="#" class="appointment-form ftco-animate">
+	    				<div class="d-md-flex">
+		    				<div class="form-group">
+		    					<input type="text" class="form-control" placeholder="Ad">
+		    				</div>
+		    				<div class="form-group ml-md-4">
+		    					<input type="text" class="form-control" placeholder="Soyad">
+		    				</div>
+	    				</div>
+	    				<div class="d-md-flex">
+	    					<div class="form-group">
+		    					<div class="form-field">
+          					<div class="select-wrap">
+                      <div class="icon"><span class="ion-ios-arrow-down"></span></div>
+                      <select name="" id="" class="form-control" style="color:#fff; background-color:#1089ff; border-color:#1089ff;">
+              						<option value="" style="color:#212529;">Program Seçin</option>
+                        <option value="" style="color:#212529;">Sanat Atölyesi</option>
+                        <option value="" style="color:#212529;">Dil Atölyesi</option>
+                        <option value="" style="color:#212529;">Müzik Atölyesi</option>
+                        <option value="" style="color:#212529;">Spor Etkinlikleri</option>
+                        <option value="" style="color:#212529;">Etüt &amp; Rehberlik</option>
+                      </select>
+                    </div>
+		              </div>
+		    				</div>
+	    					<div class="form-group ml-md-4">
+		    					<input type="text" class="form-control" placeholder="Telefon">
+		    				</div>
+	    				</div>
+	    				<div class="d-md-flex">
+	    					<div class="form-group">
+		              <textarea name="" id="" cols="30" rows="2" class="form-control" placeholder="Çocuğunuzun yaşı ve eğitim seviyesini giriniz"></textarea>
+		            </div>
+		            <div class="form-group ml-md-4">
+		              <input type="submit" value="Gönder" class="btn btn-secondary py-3 px-4">
+		            </div>
+	    				</div>
+	    			</form>
+    			</div>
+        </div>
+    	</div>
+    </section>
+
+    <section class="ftco-section">
+    	<div class="container">
+    		<div class="row justify-content-center mb-5 pb-2">
+          <div class="col-md-8 text-center heading-section ftco-animate">
+            <h2 class="mb-4"><span>Fiyat</span>landırma</h2>
+            <p>İhtiyacınıza göre esnek paketler; ayrıntılı bilgi için bize ulaşın.</p>
+          </div>
+        </div>
+    		<div class="row">
+        	<div class="col-md-6 col-lg-3 ftco-animate">
+        		<div class="pricing-entry bg-light pb-4 text-center">
+        			<div>
+	        			<h3 class="mb-3">Başlangıç</h3>
+	        			<p><span class="price">₺2500</span> <span class="per">/ 5 ay</span></p>
+	        		</div>
+	        		<div class="img" style="background-image: url(images/bg_1.jpg);"></div>
+	        		<div class="px-4">
+	        			<p>Haftada 2 oturum; temel atölyeler ve etüt desteği içerir.</p>
+        			</div>
+        			<p class="button text-center"><a href="pricing.html" class="btn btn-primary px-4 py-3">Programa Başvur</a></p>
+        		</div>
+        	</div>
+        	<div class="col-md-6 col-lg-3 ftco-animate">
+        		<div class="pricing-entry bg-light pb-4 text-center">
+        			<div>
+	        			<h3 class="mb-3">Standart</h3>
+	        			<p><span class="price">₺3500</span> <span class="per">/ 5 ay</span></p>
+	        		</div>
+	        		<div class="img" style="background-image: url(images/bg_2.jpg);"></div>
+        			<div class="px-4">
+	        			<p>Haftada 3 oturum; etüt + dil/müzik atölyeleri ve birebir rehberlik.</p>
+        			</div>
+        			<p class="button text-center"><a href="pricing.html" class="btn btn-secondary px-4 py-3">Programa Başvur</a></p>
+        		</div>
+        	</div>
+        	<div class="col-md-6 col-lg-3 ftco-animate">
+        		<div class="pricing-entry bg-light active pb-4 text-center">
+        			<div>
+	        			<h3 class="mb-3">Premium</h3>
+	        			<p><span class="price">₺5500</span> <span class="per">/ 5 ay</span></p>
+	        		</div>
+	        		<div class="img" style="background-image: url(images/bg_3.jpg);"></div>
+        			<div class="px-4">
+	        			<p>Haftada 4 oturum; STEM, sanat, spor atölyeleri ve kapsamlı veli geri bildirimi.</p>
+        			</div>
+        			<p class="button text-center"><a href="pricing.html" class="btn btn-tertiary px-4 py-3">Programa Başvur</a></p>
+        		</div>
+        	</div>
+        	<div class="col-md-6 col-lg-3 ftco-animate">
+        		<div class="pricing-entry bg-light pb-4 text-center">
+        			<div>
+	        			<h3 class="mb-3">Platin</h3>
+	        			<p><span class="price">₺9000</span> <span class="per">/ 5 ay</span></p>
+	        		</div>
+	        		<div class="img" style="background-image: url(images/bg_5.jpg);"></div>
+        			<div class="px-4">
+	        			<p>Haftada 5+ oturum; özel ders, sınav hazırlığı, performans raporları ve veli koçluğu.</p>
+        			</div>
+        			<p class="button text-center"><a href="pricing.html" class="btn btn-quarternary px-4 py-3">Programa Başvur</a></p>
+        		</div>
+        	</div>
+        </div>
+    	</div>
+    </section>
+
+		<section id="blog" class="ftco-section bg-light">
+			<div class="container">
+				<div class="row justify-content-center mb-5 pb-2">
+          <div class="col-md-8 text-center heading-section ftco-animate">
+            <h2 class="mb-4"><span>Güncel</span> Blog</h2>
+            <p>Okul-aile iş birliği, etüt ve motivasyon üzerine güncel yazılar.</p>
+          </div>
+        </div>
+				<div class="row">
+          <div class="col-md-6 col-lg-4 ftco-animate">
+            <div class="blog-entry">
+              <a href="blog-single.html" class="block-20 d-flex align-items-end" style="background-image: url('images/image_1.jpg');">
+								<div class="meta-date text-center p-2">
+                  <span class="day">27</span>
+                  <span class="mos">January</span>
+                  <span class="yr">2019</span>
+                </div>
+              </a>
+              <div class="text bg-white p-4">
+                <h3 class="heading"><a href="blog-single.html">Çocuklar İçin Verimli Ders Çalışma Alışkanlığı</a></h3>
+                <p>Erken yaşta kazanılan çalışma disiplini, kalıcı akademik başarıyı destekler.</p>
+                <div class="d-flex align-items-center mt-4">
+	                <p class="mb-0"><a href="blog-single.html" class="btn btn-secondary">Daha Fazla <span class="ion-ios-arrow-round-forward"></span></a></p>
+	                <p class="ml-auto mb-0">
+	                	<a href="#" class="mr-2">Admin</a>
+	                	<a href="#" class="meta-chat"><span class="icon-chat"></span> 3</a>
+	                </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 ftco-animate">
+            <div class="blog-entry">
+              <a href="blog-single.html" class="block-20 d-flex align-items-end" style="background-image: url('images/image_2.jpg');">
+								<div class="meta-date text-center p-2">
+                  <span class="day">27</span>
+                  <span class="mos">January</span>
+                  <span class="yr">2019</span>
+                </div>
+              </a>
+              <div class="text bg-white p-4">
+                <h3 class="heading"><a href="blog-single2.html">Etüt Merkezleri Çocukların Başarısını Nasıl Artırır?</a></h3>
+                <p>Düzenli etüt, rehberlik ve motivasyon desteğiyle akademik gelişimi hızlandırır.</p>
+                <div class="d-flex align-items-center mt-4">
+	                <p class="mb-0"><a href="blog-single2.html" class="btn btn-secondary">Daha Fazla <span class="ion-ios-arrow-round-forward"></span></a></p>
+	                <p class="ml-auto mb-0">
+	                	<a href="#" class="mr-2">Admin</a>
+	                	<a href="#" class="meta-chat"><span class="icon-chat"></span> 3</a>
+	                </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 ftco-animate">
+            <div class="blog-entry">
+              <a href="blog-single.html" class="block-20 d-flex align-items-end" style="background-image: url('images/image_3.jpg');">
+								<div class="meta-date text-center p-2">
+                  <span class="day">27</span>
+                  <span class="mos">January</span>
+                  <span class="yr">2019</span>
+                </div>
+              </a>
+              <div class="text bg-white p-4">
+                <h3 class="heading"><a href="blog.html">Ailelerle Etkili İletişim İpuçları</a></h3>
+                <p>Öğretmen-veli iletişiminde şeffaflık ve düzenli paylaşımın önemi.</p>
+                <div class="d-flex align-items-center mt-4">
+	                <p class="mb-0"><a href="blog.html" class="btn btn-secondary">Daha Fazla <span class="ion-ios-arrow-round-forward"></span></a></p>
+	                <p class="ml-auto mb-0">
+	                	<a href="#" class="mr-2">Admin</a>
+	                	<a href="#" class="meta-chat"><span class="icon-chat"></span> 3</a>
+	                </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+			</div>
+		</section>
+
+		<section id="galeri" class="ftco-gallery">
+    	<div class="container-wrap">
+    		<div class="row no-gutters">
+					<div class="col-md-3 ftco-animate">
+						<a href="images/course-1.jpg" data-mfp-gallery="galeri" class="gallery image-popup img d-flex align-items-center" style="background-image: url(images/course-1.jpg);"></a>
+					</div>
+					<div class="col-md-3 ftco-animate">
+						<a href="images/image_2.jpg" data-mfp-gallery="galeri" class="gallery image-popup img d-flex align-items-center" style="background-image: url(images/image_2.jpg);"></a>
+					</div>
+					<div class="col-md-3 ftco-animate">
+						<a href="images/image_3.jpg" data-mfp-gallery="galeri" class="gallery image-popup img d-flex align-items-center" style="background-image: url(images/image_3.jpg);"></a>
+					</div>
+					<div class="col-md-3 ftco-animate">
+						<a href="images/image_4.jpg" data-mfp-gallery="galeri" class="gallery image-popup img d-flex align-items-center" style="background-image: url(images/image_4.jpg);"></a>
+					</div>
+        </div>
+    	</div>
+    </section>
+
+		
+    <footer class="ftco-footer ftco-bg-dark ftco-section">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-md-6 col-lg-3">
+            <div class="ftco-footer-widget mb-5">
+            	<h2 class="ftco-heading-2">Sorunuz mu var?</h2>
+            	<div class="block-23 mb-3">
+	              <ul>
+	                <li><span class="icon icon-map-marker"></span><span class="text">Adres bilgileri, İzmit/Kocaeli</span></li>
+	                <li><a href="#"><span class="icon icon-phone"></span><span class="text">+90 555 555 55 55</span></a></li>
+	                <li><a href="#"><span class="icon icon-envelope"></span><span class="text">info@etutsitesi.com</span></a></li>
+	              </ul>
+	            </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="ftco-footer-widget mb-5">
+            	<h2 class="ftco-heading-2">Son Blog Yazıları</h2>
+              <div class="block-21 mb-4 d-flex">
+                <a class="blog-img mr-4" href="blog-single.html" style="background-image: url(images/image_1.jpg);"></a>
+                <div class="text">
+                  <h3 class="heading"><a href="blog-single.html">Çocuklar İçin Verimli Ders Çalışma Alışkanlığı</a></h3>
+                  <div class="meta">
+                    <div><a href="blog-single.html"><span class="icon-calendar"></span> Jan 27, 2019</a></div>
+                    <div><a href="blog-single.html"><span class="icon-person"></span> Admin</a></div>
+                    <div><a href="blog-single.html"><span class="icon-chat"></span> 3</a></div>
+                  </div>
+                </div>
+              </div>
+              <div class="block-21 mb-5 d-flex">
+                <a class="blog-img mr-4" href="blog-single2.html" style="background-image: url(images/image_2.jpg);"></a>
+                <div class="text">
+                  <h3 class="heading"><a href="blog-single2.html">Etüt Merkezleri Başarıyı Nasıl Artırır?</a></h3>
+                  <div class="meta">
+                    <div><a href="blog-single2.html"><span class="icon-calendar"></span> Jan 27, 2019</a></div>
+                    <div><a href="blog-single2.html"><span class="icon-person"></span> Admin</a></div>
+                    <div><a href="blog-single2.html"><span class="icon-chat"></span> 3</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="ftco-footer-widget mb-5 ml-md-4">
+              <h2 class="ftco-heading-2">Linkler</h2>
+              <ul class="list-unstyled">
+                <li><a href="index.html"><span class="ion-ios-arrow-round-forward mr-2"></span>Anasayfa</a></li>
+                <li><a href="about.html"><span class="ion-ios-arrow-round-forward mr-2"></span>Hakkımızda</a></li>
+                <li><a href="teacher.html"><span class="ion-ios-arrow-round-forward mr-2"></span>Öğretmenler</a></li>
+                <li><a href="courses.html"><span class="ion-ios-arrow-round-forward mr-2"></span>Eğitimler</a></li>
+                <li><a href="pricing.html"><span class="ion-ios-arrow-round-forward mr-2"></span>Fiyatlandırma</a></li>
+                <li><a href="blog.html"><span class="ion-ios-arrow-round-forward mr-2"></span>Blog</a></li>
+                <li><a href="contact.html"><span class="ion-ios-arrow-round-forward mr-2"></span>İletişim</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="ftco-footer-widget mb-5">
+            	<h2 class="ftco-heading-2">Abone olup gönderilerden haberdar olun!</h2>
+              <form action="#" class="subscribe-form">
+                <div class="form-group">
+                  <input type="text" class="form-control mb-2 text-center" placeholder="Email adresinizi giriniz">
+                  <input type="submit" value="Abone Ol!" class="form-control submit px-3">
+                </div>
+              </form>
+            </div>
+            <div class="ftco-footer-widget mb-5">
+            	<h2 class="ftco-heading-2 mb-0">Bizi Sosyal Medyadan Takip Edin!</h2>
+            	<ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-3">
+                <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+                <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+                <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12 text-center">
+
+            <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+  
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+  <!-- Teklif formu başarı modalı -->
+  <div class="modal fade" id="teklifSuccessModal" tabindex="-1" role="dialog" aria-labelledby="teklifSuccessModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="teklifSuccessModalLabel">Talebiniz Alındı</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          Talebiniz bize ulaştı. En kısa sürede sizinle iletişime geçeceğiz.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-dismiss="modal">Tamam</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Duyuru modalları -->
+  <div class="modal fade" id="duyuru1Modal" tabindex="-1" role="dialog" aria-labelledby="duyuru1Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="duyuru1Label">Yeni Dönem Kayıt Avantajı</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted mb-2"><span class="icon-calendar mr-1"></span>07 Aralık 2025</p>
+          <p>Erken kayıt yaptıran öğrenciler için %15 indirim ve ücretsiz deneme dersi sağlanır. Kontenjanlar sınırlıdır.</p>
+          <ul class="list-unstyled mt-3">
+            <li><span class="icon-file-pdf-o mr-2"></span>Başvuru Koşulları (PDF)</li>
+            <li><span class="icon-file-word-o mr-2"></span>Veli Bilgilendirme (Word)</li>
+            <li><span class="icon-image mr-2"></span>Tanıtım Görseli</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="duyuru2Modal" tabindex="-1" role="dialog" aria-labelledby="duyuru2Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="duyuru2Label">STEM Atölye Haftası</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted mb-2"><span class="icon-calendar mr-1"></span>30 Kasım 2025</p>
+          <p>Fen, teknoloji ve mühendislik temelli deneyler; robotik ve kodlama tanışma seansları dahildir.</p>
+          <ul class="list-unstyled mt-3">
+            <li><span class="icon-file-pdf-o mr-2"></span>Program Akışı (PDF)</li>
+            <li><span class="icon-image mr-2"></span>Atölye Görselleri</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="duyuru3Modal" tabindex="-1" role="dialog" aria-labelledby="duyuru3Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="duyuru3Label">Aile İletişim Semineri</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted mb-2"><span class="icon-calendar mr-1"></span>22 Kasım 2025</p>
+          <p>Öğrenmeyi destekleyen aile içi iletişim, motivasyon ve rutin oluşturma üzerine ücretsiz seminer.</p>
+          <ul class="list-unstyled mt-3">
+            <li><span class="icon-file-word-o mr-2"></span>Seminer Notları (Word)</li>
+            <li><span class="icon-image mr-2"></span>Sunum Görselleri</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="duyuru4Modal" tabindex="-1" role="dialog" aria-labelledby="duyuru4Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="duyuru4Label">Sanat &amp; Müzik Günleri</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted mb-2"><span class="icon-calendar mr-1"></span>15 Kasım 2025</p>
+          <p>Hafta sonu resim, heykel ve ritim atölyeleri ile yaratıcı üretim desteklenir.</p>
+          <ul class="list-unstyled mt-3">
+            <li><span class="icon-file-pdf-o mr-2"></span>Etkinlik Takvimi (PDF)</li>
+            <li><span class="icon-image mr-2"></span>Atölye Görselleri</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="duyuru5Modal" tabindex="-1" role="dialog" aria-labelledby="duyuru5Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="duyuru5Label">Ödev ve Etüt Destek Paketi</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted mb-2"><span class="icon-calendar mr-1"></span>08 Kasım 2025</p>
+          <p>Haftada 3 gün ödev desteği, birebir rehberlik ve aylık gelişim raporları içerir.</p>
+          <ul class="list-unstyled mt-3">
+            <li><span class="icon-file-pdf-o mr-2"></span>Paket İçeriği (PDF)</li>
+            <li><span class="icon-file-word-o mr-2"></span>Sözleşme Taslağı (Word)</li>
+            <li><span class="icon-image mr-2"></span>Tanıtım Görseli</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Anasayfa duyurularını JSON'dan yükle (ilk 3 kayıt)
+    (function() {
+      var listEl = document.getElementById('anasayfa-duyuru-list');
+      if (!listEl) return;
+      var modalTitle = document.getElementById('anasayfaDuyuruModalLabel');
+      var modalDate = document.getElementById('anasayfa-duyuru-tarih');
+      var modalContent = document.getElementById('anasayfa-duyuru-icerik');
+      var modalAttachments = document.getElementById('anasayfa-duyuru-ekler');
+
+      var fallback = [
+        {"id":1,"baslik":"Yeni Dönem Kayıt Avantajı","tarih":"2025-12-07","icerik":"Erken kayıt yaptıran öğrenciler için %15 indirim ve ücretsiz deneme dersi sağlanır. Kontenjanlar sınırlıdır.","ekler":[{"ad":"Başvuru Koşulları (PDF)","icon":"icon-file-pdf-o"},{"ad":"Veli Bilgilendirme (Word)","icon":"icon-file-word-o"},{"ad":"Tanıtım Görseli","icon":"icon-image"}]},
+        {"id":2,"baslik":"STEM Atölye Haftası","tarih":"2025-11-30","icerik":"Fen, teknoloji ve mühendislik temelli deneyler; robotik ve kodlama tanışma seansları dahildir.","ekler":[{"ad":"Program Akışı (PDF)","icon":"icon-file-pdf-o"},{"ad":"Atölye Görselleri","icon":"icon-image"}]},
+        {"id":3,"baslik":"Aile İletişim Semineri","tarih":"2025-11-22","icerik":"Öğrenmeyi destekleyen aile içi iletişim, motivasyon ve rutin oluşturma üzerine ücretsiz seminer.","ekler":[{"ad":"Seminer Notları (Word)","icon":"icon-file-word-o"},{"ad":"Sunum Görselleri","icon":"icon-image"}]},
+        {"id":4,"baslik":"Sanat & Müzik Günleri","tarih":"2025-11-15","icerik":"Hafta sonu resim, heykel ve ritim atölyeleri ile yaratıcı üretim desteklenir.","ekler":[{"ad":"Etkinlik Takvimi (PDF)","icon":"icon-file-pdf-o"},{"ad":"Atölye Görselleri","icon":"icon-image"}]},
+        {"id":5,"baslik":"Ödev ve Etüt Destek Paketi","tarih":"2025-11-08","icerik":"Haftada 3 gün ödev desteği, birebir rehberlik ve aylık gelişim raporları içerir.","ekler":[{"ad":"Paket İçeriği (PDF)","icon":"icon-file-pdf-o"},{"ad":"Sözleşme Taslağı (Word)","icon":"icon-file-word-o"},{"ad":"Tanıtım Görseli","icon":"icon-image"}]}
+      ];
+
+      function formatDate(value) {
+        var d = new Date(value);
+        if (isNaN(d.getTime())) return value;
+        return d.toLocaleDateString('tr-TR', { year: 'numeric', month: 'long', day: 'numeric' });
+      }
+
+      function render(items) {
+        listEl.innerHTML = '';
+        if (!items.length) {
+          listEl.innerHTML = '<div class="col-12 text-center text-muted py-4">Henüz duyuru bulunmuyor.</div>';
+          return;
+        }
+        items.slice(0, 6).forEach(function(item) {
+          var col = document.createElement('div');
+          col.className = 'col-md-6 col-lg-4 d-flex mb-4';
+
+          var card = document.createElement('div');
+          card.className = 'card shadow-sm w-100 border-0';
+
+          var body = document.createElement('div');
+          body.className = 'card-body d-flex flex-column';
+          body.innerHTML =
+            '<div class="text-muted small mb-2"><span class="icon-calendar mr-1"></span>' + formatDate(item.tarih) + '</div>' +
+            '<h5 class="card-title">' + item.baslik + '</h5>' +
+            '<p class="card-text">' + (item.icerik || '').slice(0, 140) + ((item.icerik && item.icerik.length > 140) ? '...' : '') + '</p>';
+
+          var btn = document.createElement('button');
+          btn.className = 'btn btn-secondary btn-sm mt-auto align-self-start';
+          btn.textContent = 'Detay';
+          btn.onclick = function() {
+            modalTitle.textContent = item.baslik;
+            modalDate.textContent = formatDate(item.tarih);
+            modalContent.textContent = item.icerik;
+            if (item.ekler && item.ekler.length) {
+              var attachments = item.ekler.map(function(ek) {
+                var icon = ek.icon || 'icon-file';
+                var label = ek.ad || 'Ek';
+                if (icon === 'icon-image' && ek.href) {
+                  return '<li class="mb-2"><div class="mb-1 text-muted small">' + label + '</div><img src="' + ek.href + '" alt="' + label + '" class="img-fluid rounded"></li>';
+                }
+                if (ek.href) {
+                  return '<li><a href="' + ek.href + '" target="_blank" rel="noopener" class="d-flex align-items-center"><span class="' + icon + ' mr-2"></span>' + label + '</a></li>';
+                }
+                return '<li><span class="' + icon + ' mr-2"></span>' + label + '</li>';
+              }).join('');
+              modalAttachments.innerHTML = '<h6>Ekler</h6><ul class="list-unstyled mb-0">' + attachments + '</ul>';
+            } else {
+              modalAttachments.innerHTML = '';
+            }
+            $('#anasayfaDuyuruModal').modal('show');
+          };
+
+          body.appendChild(btn);
+          card.appendChild(body);
+          col.appendChild(card);
+          listEl.appendChild(col);
+        });
+      }
+
+      function load() {
+        var url = 'data/duyurular.json?cb=' + Date.now();
+        fetch(url)
+          .then(function(res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+          })
+          .then(function(data) {
+            var sorted = (data || []).sort(function(a,b) {
+              return new Date(b.tarih) - new Date(a.tarih);
+            });
+            render(sorted);
+          })
+          .catch(function(err) {
+            console.warn('Anasayfa duyurular yüklenemedi, fallback kullanılıyor:', err && err.message);
+            var sorted = fallback.sort(function(a,b) {
+              return new Date(b.tarih) - new Date(a.tarih);
+            });
+            render(sorted);
+          });
+      }
+
+      load();
+    })();
+  </script>
+  <script>
+    (function($) {
+      $('#teklifFormu').on('submit', function(e) {
+        e.preventDefault();
+        var form = this;
+        $('#teklifSuccessModal').modal('show');
+        form.reset();
+      });
+    })(jQuery);
+  </script>
+    
+  </body>
+</html>

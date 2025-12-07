@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "baslik": "Yeni Dönem Kayıt Avantajı",
+    "tarih": "2025-12-07",
+    "icerik": "Erken kayıt yaptıranlar için %15 indirim ve ücretsiz deneme dersi. Kontenjanlar sınırlı.",
+    "ekler": [
+      { "ad": "Başvuru Koşulları (PDF)", "icon": "icon-file-pdf-o", "href": "https://example.com/basvuru-kosullari.pdf" },
+      { "ad": "Veli Bilgilendirme (Word)", "icon": "icon-file-word-o", "href": "https://example.com/veli-bilgilendirme.docx" },
+      { "ad": "Tanıtım Afişi", "icon": "icon-image", "href": "images/image_1.jpg" }
+    ]
+  },
+  {
+    "id": 2,
+    "baslik": "STEM Atölye Haftası",
+    "tarih": "2025-11-30",
+    "icerik": "Fen, teknoloji ve mühendislik temelli deneyler; robotik ve kodlama tanışma seansları dahildir.",
+    "ekler": [
+      { "ad": "Program Akışı (PDF)", "icon": "icon-file-pdf-o", "href": "https://example.com/stem-program.pdf" },
+      { "ad": "Atölye Görselleri", "icon": "icon-image", "href": "images/image_2.jpg" }
+    ]
+  },
+  {
+    "id": 3,
+    "baslik": "Aile İletişim Semineri",
+    "tarih": "2025-11-22",
+    "icerik": "Öğrenmeyi destekleyen aile içi iletişim, motivasyon ve rutin oluşturma üzerine ücretsiz seminer.",
+    "ekler": [
+      { "ad": "Seminer Notları (Word)", "icon": "icon-file-word-o", "href": "https://example.com/seminer-notlari.docx" },
+      { "ad": "Sunum PDF", "icon": "icon-file-pdf-o", "href": "https://example.com/seminer-sunum.pdf" },
+      { "ad": "Sunum Görselleri", "icon": "icon-image", "href": "images/bg_3.jpg" }
+    ]
+  },
+  {
+    "id": 4,
+    "baslik": "Sanat & Müzik Günleri",
+    "tarih": "2025-11-15",
+    "icerik": "Hafta sonu resim, heykel ve ritim atölyeleri ile yaratıcı üretim desteklenir.",
+    "ekler": [
+      { "ad": "Etkinlik Takvimi (PDF)", "icon": "icon-file-pdf-o", "href": "https://example.com/sanat-muzik-takvim.pdf" },
+      { "ad": "Atölye Görselleri", "icon": "icon-image", "href": "images/course-1.jpg" }
+    ]
+  },
+  {
+    "id": 5,
+    "baslik": "Ödev ve Etüt Destek Paketi",
+    "tarih": "2025-11-08",
+    "icerik": "Haftada 3 gün ödev desteği, birebir rehberlik ve aylık gelişim raporları içerir.",
+    "ekler": [
+      { "ad": "Paket İçeriği (PDF)", "icon": "icon-file-pdf-o", "href": "https://example.com/etut-paket.pdf" },
+      { "ad": "Sözleşme Taslağı (Word)", "icon": "icon-file-word-o", "href": "https://example.com/etut-sozlesme.docx" },
+      { "ad": "Tanıtım Görseli", "icon": "icon-image", "href": "images/course-2.jpg" }
+    ]
+  },
+  {
+    "id": 6,
+    "baslik": "Kış Kampı & Doğa Etkinlikleri",
+    "tarih": "2025-12-20",
+    "icerik": "Doğa yürüyüşleri, kamp ateşi ve takım oyunlarıyla 2 günlük kış kampı.",
+    "ekler": [
+      { "ad": "Kamp Programı (PDF)", "icon": "icon-file-pdf-o", "href": "https://example.com/kis-kampi-program.pdf" },
+      { "ad": "Ebeveyn Onam Formu (Word)", "icon": "icon-file-word-o", "href": "https://example.com/kis-kampi-onam.docx" },
+      { "ad": "Kamp Fotoğrafları", "icon": "icon-image", "href": "images/bg_4.jpg" }
+    ]
+  },
+  {
+    "id": 7,
+    "baslik": "Kodlama ve Robotik Atölyesi",
+    "tarih": "2025-12-14",
+    "icerik": "Blok tabanlı kodlama, basit robot montajı ve sensörlerle uygulama odaklı atölye.",
+    "ekler": [
+      { "ad": "Atölye İçeriği (PDF)", "icon": "icon-file-pdf-o", "href": "https://example.com/kodlama-icerik.pdf" },
+      { "ad": "Veliler İçin Kılavuz (Word)", "icon": "icon-file-word-o", "href": "https://example.com/kodlama-kilavuz.docx" },
+      { "ad": "Atölye Fotoğrafları", "icon": "icon-image", "href": "images/course-3.jpg" }
+    ]
+  }
+]
+
